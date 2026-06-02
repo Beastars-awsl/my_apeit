@@ -50,7 +50,7 @@ export const exerciseHints = {
 // Content navigation order
 export const contentOrder = [
     'tutorial-how-to',
-    'intro', 
+    'intro',
     'lesson-1',
     'exercises-1',
     'lesson-2',
@@ -65,4 +65,62 @@ export const contentOrder = [
     'exercises-6',
     'lesson-7',
     'exercises-7'
-]; 
+];
+
+// Sidebar structure for dynamic rendering
+export const sidebarStructure = [
+    {
+        sectionKey: 'nav.section.gettingStarted',
+        links: [
+            { id: 'tutorial-how-to', key: 'nav.link.tutorial-how-to' },
+            { id: 'intro', key: 'nav.link.intro' }
+        ]
+    },
+    {
+        sectionKey: 'nav.section.coreLessons',
+        links: [
+            { id: 'lesson-1', key: 'nav.link.lesson-1', subLinks: [{ id: 'exercises-1', key: 'nav.link.exercises' }] },
+            { id: 'lesson-2', key: 'nav.link.lesson-2', subLinks: [{ id: 'exercises-2', key: 'nav.link.exercises' }] },
+            { id: 'lesson-3', key: 'nav.link.lesson-3', subLinks: [{ id: 'exercises-3', key: 'nav.link.exercises' }] },
+            { id: 'lesson-4', key: 'nav.link.lesson-4', subLinks: [{ id: 'exercises-4', key: 'nav.link.exercises' }] },
+            { id: 'lesson-5', key: 'nav.link.lesson-5', subLinks: [{ id: 'exercises-5', key: 'nav.link.exercises' }] },
+            { id: 'lesson-6', key: 'nav.link.lesson-6', subLinks: [{ id: 'exercises-6', key: 'nav.link.exercises' }] },
+            { id: 'lesson-7', key: 'nav.link.lesson-7', subLinks: [{ id: 'exercises-7', key: 'nav.link.exercises' }] }
+        ]
+    },
+    {
+        sectionKey: 'nav.section.advancedTopics',
+        links: [
+            { id: 'complex-chatbot', key: 'nav.link.complex-chatbot' },
+            { id: 'complex-legal', key: 'nav.link.complex-legal' },
+            { id: 'complex-financial', key: 'nav.link.complex-financial' },
+            { id: 'exercises-9', key: 'nav.link.exercises-9' },
+            { id: 'congratulations', key: 'nav.link.congratulations' }
+        ]
+    },
+    {
+        sectionKey: 'nav.section.appendix',
+        links: [
+            { id: 'appendix-chaining', key: 'nav.link.appendix-chaining' },
+            { id: 'appendix-function', key: 'nav.link.appendix-function' },
+            { id: 'appendix-search', key: 'nav.link.appendix-search' }
+        ]
+    }
+];
+
+// Get localized content based on current language
+export function getLocalizedContent(sectionId) {
+    const raw = tutorialContent[sectionId];
+    if (!raw) return null;
+    const lang = window.i18n ? window.i18n.lang : 'en';
+
+    const title = (typeof raw.title === 'object')
+        ? (raw.title[lang] || raw.title['en'])
+        : raw.title;
+
+    const content = (typeof raw.content === 'object')
+        ? (raw.content[lang] || raw.content['en'])
+        : raw.content;
+
+    return { ...raw, title, content };
+} 

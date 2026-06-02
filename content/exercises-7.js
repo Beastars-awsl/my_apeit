@@ -1,26 +1,26 @@
 export const exercises7 = {
     id: 'exercises-7',
-    title: 'Exercises 7: Using Examples (Few-Shot Prompting)',
-    content: `
+    title: { en: 'Exercises 7: Using Examples (Few-Shot Prompting)', zh: '练习七：使用示例（Few-Shot提示）' },
+    content: { en: `
         <h1>Exercises 7: Using Examples (Few-Shot Prompting)</h1>
-        
+
         <p>Master the art of few-shot prompting by creating effective examples that guide Claude to produce exactly what you want.</p>
 
         <div class="exercise-container">
             <h2>🎯 Exercise 7.1: Basic Few-Shot Pattern</h2>
-            
+
             <p><strong>Task:</strong> Create a few-shot prompt for converting casual text into professional business language.</p>
-            
+
             <div class="exercise-input">
                 <label for="exercise-7-1">Your few-shot prompt with examples:</label>
                 <textarea id="exercise-7-1" rows="10" placeholder="Create 2-3 examples showing casual → professional conversion..."></textarea>
                 <button onclick="runExercise('7-1')" class="btn btn-primary">Test Few-Shot Pattern</button>
             </div>
-            
+
             <div id="result-7-1" class="exercise-result"></div>
-            
+
             <p><strong>Test case:</strong> "Hey, can you send me that report ASAP? I need it for my meeting tomorrow."</p>
-            
+
             <div class="hint-box">
                 <details>
                     <summary>💡 Hint</summary>
@@ -31,19 +31,19 @@ export const exercises7 = {
 
         <div class="exercise-container">
             <h2>🎯 Exercise 7.2: Data Extraction Examples</h2>
-            
+
             <p><strong>Challenge:</strong> Create a few-shot prompt for extracting key information from restaurant reviews.</p>
-            
+
             <div class="exercise-input">
                 <label for="exercise-7-2">Your data extraction prompt:</label>
                 <textarea id="exercise-7-2" rows="12" placeholder="Create examples showing review → structured data extraction..."></textarea>
                 <button onclick="runExercise('7-2')" class="btn btn-primary">Test Data Extraction</button>
             </div>
-            
+
             <div id="result-7-2" class="exercise-result"></div>
-            
+
             <p><strong>Test review:</strong> "Amazing Italian place! The pasta was perfect and service was quick. A bit pricey at $25 per dish but worth it. Very crowded on weekends."</p>
-            
+
             <div class="solution-box">
                 <details>
                     <summary>✅ Sample Structure</summary>
@@ -55,7 +55,7 @@ Review: "Great sushi spot! Fresh fish, friendly staff. $15-20 per roll. Gets bus
 Extracted Info: {
   "cuisine": "Sushi/Japanese",
   "food_quality": "Great - fresh fish",
-  "service": "Friendly staff", 
+  "service": "Friendly staff",
   "price_range": "$15-20 per roll",
   "crowd_level": "Busy during lunch",
   "overall_sentiment": "Positive"
@@ -67,58 +67,58 @@ Extracted Info: {
 
         <div class="exercise-container">
             <h2>🎯 Exercise 7.3: Creative Writing Style</h2>
-            
+
             <p><strong>Scenario:</strong> Create examples for writing engaging social media posts for different types of businesses.</p>
-            
+
             <div class="exercise-input">
                 <label for="exercise-7-3">Your creative style examples:</label>
                 <textarea id="exercise-7-3" rows="12" placeholder="Show examples of business → social media post conversion..."></textarea>
                 <button onclick="runExercise('7-3')" class="btn btn-primary">Test Creative Style</button>
             </div>
-            
+
             <div id="result-7-3" class="exercise-result"></div>
-            
+
             <p><strong>Test business:</strong> Local bookstore hosting a poetry reading event next Friday at 7 PM</p>
         </div>
 
         <div class="exercise-container">
             <h2>🎯 Exercise 7.4: Chain-of-Thought Examples</h2>
-            
+
             <p><strong>Advanced Challenge:</strong> Create few-shot examples that show reasoning process for business decisions.</p>
-            
+
             <div class="exercise-input">
                 <label for="exercise-7-4">Your chain-of-thought prompt:</label>
                 <textarea id="exercise-7-4" rows="12" placeholder="Show examples with step-by-step reasoning..."></textarea>
                 <button onclick="runExercise('7-4')" class="btn btn-primary">Test Reasoning Examples</button>
             </div>
-            
+
             <div id="result-7-4" class="exercise-result"></div>
-            
+
             <p><strong>Test scenario:</strong> A coffee shop owner deciding whether to extend hours until 10 PM</p>
         </div>
 
         <div class="exercise-container">
             <h2>🎯 Exercise 7.5: Classification with Multiple Categories</h2>
-            
+
             <p><strong>Task:</strong> Create examples for classifying customer support tickets into categories.</p>
-            
+
             <div class="exercise-input">
                 <label for="exercise-7-5">Your classification prompt:</label>
                 <textarea id="exercise-7-5" rows="12" placeholder="Create examples covering different ticket types..."></textarea>
                 <button onclick="runExercise('7-5')" class="btn btn-primary">Test Classification</button>
             </div>
-            
+
             <div id="result-7-5" class="exercise-result"></div>
-            
+
             <p><strong>Categories:</strong> Technical Issue, Billing Question, Feature Request, Complaint, Compliment</p>
             <p><strong>Test ticket:</strong> "I love the new dashboard design! However, I can't figure out how to export my data to CSV. Can you help?"</p>
         </div>
 
         <div class="exercise-container">
             <h2>🎯 Exercise 7.6: Zero-Shot vs Few-Shot Comparison</h2>
-            
+
             <p>Compare the effectiveness of zero-shot vs few-shot prompting for the same task:</p>
-            
+
             <div class="comparison-exercise">
                 <div class="prompt-option">
                     <h4>Zero-Shot Approach</h4>
@@ -127,7 +127,7 @@ Extracted Info: {
                     </div>
                     <button onclick="comparePrompts('A-7', 'Write compelling product descriptions that highlight benefits and create urgency.\n\nProduct: Wireless noise-canceling headphones')" class="btn btn-secondary">Try Zero-Shot</button>
                 </div>
-                
+
                 <div class="prompt-option">
                     <h4>Few-Shot Approach</h4>
                     <div class="code-block">
@@ -137,32 +137,32 @@ Example 1:
 Product: Smart Watch
 Description: "Don't let another workout go untracked. This smart watch monitors your heart rate, counts your steps, and keeps you motivated with personalized fitness goals. Limited stock - only 50 left!"
 
-Example 2:  
+Example 2:
 Product: Coffee Maker
 Description: "Wake up to café-quality coffee every morning. This programmable coffee maker brews the perfect cup while you sleep, so you never have to wait for your caffeine fix. Order today and transform your mornings forever!"</pre>
                     </div>
                     <button onclick="comparePrompts('B-7', 'Write compelling product descriptions following these examples:\n\nExample 1:\nProduct: Smart Watch\nDescription: \"Don\\'t let another workout go untracked. This smart watch monitors your heart rate, counts your steps, and keeps you motivated with personalized fitness goals. Limited stock - only 50 left!\"\n\nExample 2:\nProduct: Coffee Maker\nDescription: \"Wake up to café-quality coffee every morning. This programmable coffee maker brews the perfect cup while you sleep, so you never have to wait for your caffeine fix. Order today and transform your mornings forever!\"\n\nNow write a description for:\nProduct: Wireless noise-canceling headphones')" class="btn btn-secondary">Try Few-Shot</button>
                 </div>
             </div>
-            
+
             <div id="comparison-results-7" class="comparison-results"></div>
         </div>
 
         <div class="exercise-container">
             <h2>🎯 Exercise 7.7: Edge Case Handling</h2>
-            
+
             <p><strong>Advanced Practice:</strong> Create examples that show how to handle edge cases and unusual inputs.</p>
-            
+
             <div class="exercise-input">
                 <label for="exercise-7-7">Your edge case examples:</label>
                 <textarea id="exercise-7-7" rows="12" placeholder="Show examples handling incomplete, ambiguous, or unusual inputs..."></textarea>
                 <button onclick="runExercise('7-7')" class="btn btn-primary">Test Edge Cases</button>
             </div>
-            
+
             <div id="result-7-7" class="exercise-result"></div>
-            
+
             <p><strong>Task:</strong> Email sentiment analysis that handles incomplete emails, mixed emotions, and sarcasm</p>
-            
+
             <div class="hint-box">
                 <details>
                     <summary>💡 Edge Case Types</summary>
@@ -188,7 +188,194 @@ Description: "Wake up to café-quality coffee every morning. This programmable c
                 <li>Few-shot dramatically outperforms zero-shot for complex tasks</li>
             </ul>
         </div>
-    `
+    `, zh: `
+        <h1>练习七：使用示例（Few-Shot 提示）</h1>
+
+        <p>通过创建有效的示例来掌握 few-shot 提示的技巧，引导 Claude 精确生成你想要的内容。</p>
+
+        <div class="exercise-container">
+            <h2>🎯 练习 7.1：基础 Few-Shot 模式</h2>
+
+            <p><strong>任务：</strong>创建一个 few-shot 提示，用于将随意的文本转换为专业的商务语言。</p>
+
+            <div class="exercise-input">
+                <label for="exercise-7-1">你带有示例的 few-shot 提示：</label>
+                <textarea id="exercise-7-1" rows="10" placeholder="Create 2-3 examples showing casual → professional conversion..."></textarea>
+                <button onclick="runExercise('7-1')" class="btn btn-primary">测试 Few-Shot 模式</button>
+            </div>
+
+            <div id="result-7-1" class="exercise-result"></div>
+
+            <p><strong>测试用例：</strong>"Hey, can you send me that report ASAP? I need it for my meeting tomorrow."</p>
+
+            <div class="hint-box">
+                <details>
+                    <summary>💡 提示</summary>
+                    <p>展示不同类型的随意语言示例：俚语、非正式请求、缩写词汇。展示一致的专业语气和结构。</p>
+                </details>
+            </div>
+        </div>
+
+        <div class="exercise-container">
+            <h2>🎯 练习 7.2：数据提取示例</h2>
+
+            <p><strong>挑战：</strong>创建一个 few-shot 提示，用于从餐厅评论中提取关键信息。</p>
+
+            <div class="exercise-input">
+                <label for="exercise-7-2">你的数据提取提示：</label>
+                <textarea id="exercise-7-2" rows="12" placeholder="Create examples showing review → structured data extraction..."></textarea>
+                <button onclick="runExercise('7-2')" class="btn btn-primary">测试数据提取</button>
+            </div>
+
+            <div id="result-7-2" class="exercise-result"></div>
+
+            <p><strong>测试评论：</strong>"Amazing Italian place! The pasta was perfect and service was quick. A bit pricey at $25 per dish but worth it. Very crowded on weekends."</p>
+
+            <div class="solution-box">
+                <details>
+                    <summary>✅ 示例结构</summary>
+                    <div class="code-block">
+                        <pre>Extract key information from restaurant reviews:
+
+Example 1:
+Review: "Great sushi spot! Fresh fish, friendly staff. $15-20 per roll. Gets busy during lunch."
+Extracted Info: {
+  "cuisine": "Sushi/Japanese",
+  "food_quality": "Great - fresh fish",
+  "service": "Friendly staff",
+  "price_range": "$15-20 per roll",
+  "crowd_level": "Busy during lunch",
+  "overall_sentiment": "Positive"
+}</pre>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <div class="exercise-container">
+            <h2>🎯 练习 7.3：创意写作风格</h2>
+
+            <p><strong>场景：</strong>为不同类型的商家创建引人入胜的社交媒体帖子示例。</p>
+
+            <div class="exercise-input">
+                <label for="exercise-7-3">你的创意风格示例：</label>
+                <textarea id="exercise-7-3" rows="12" placeholder="Show examples of business → social media post conversion..."></textarea>
+                <button onclick="runExercise('7-3')" class="btn btn-primary">测试创意风格</button>
+            </div>
+
+            <div id="result-7-3" class="exercise-result"></div>
+
+            <p><strong>测试商家：</strong>本地书店将于下周五晚上7点举办诗歌朗诵活动</p>
+        </div>
+
+        <div class="exercise-container">
+            <h2>🎯 练习 7.4：思维链示例</h2>
+
+            <p><strong>进阶挑战：</strong>创建展示商业决策推理过程的 few-shot 示例。</p>
+
+            <div class="exercise-input">
+                <label for="exercise-7-4">你的思维链提示：</label>
+                <textarea id="exercise-7-4" rows="12" placeholder="Show examples with step-by-step reasoning..."></textarea>
+                <button onclick="runExercise('7-4')" class="btn btn-primary">测试推理示例</button>
+            </div>
+
+            <div id="result-7-4" class="exercise-result"></div>
+
+            <p><strong>测试场景：</strong>一位咖啡店老板决定是否将营业时间延长至晚上10点</p>
+        </div>
+
+        <div class="exercise-container">
+            <h2>🎯 练习 7.5：多类别分类</h2>
+
+            <p><strong>任务：</strong>创建用于将客户支持工单分类的示例。</p>
+
+            <div class="exercise-input">
+                <label for="exercise-7-5">你的分类提示：</label>
+                <textarea id="exercise-7-5" rows="12" placeholder="Create examples covering different ticket types..."></textarea>
+                <button onclick="runExercise('7-5')" class="btn btn-primary">测试分类</button>
+            </div>
+
+            <div id="result-7-5" class="exercise-result"></div>
+
+            <p><strong>类别：</strong>技术问题、账单问题、功能请求、投诉、表扬</p>
+            <p><strong>测试工单：</strong>"I love the new dashboard design! However, I can't figure out how to export my data to CSV. Can you help?"</p>
+        </div>
+
+        <div class="exercise-container">
+            <h2>🎯 练习 7.6：Zero-Shot 与 Few-Shot 对比</h2>
+
+            <p>比较同一任务中 zero-shot 与 few-shot 提示的有效性：</p>
+
+            <div class="comparison-exercise">
+                <div class="prompt-option">
+                    <h4>Zero-Shot 方法</h4>
+                    <div class="code-block">
+                        <pre>Write compelling product descriptions that highlight benefits and create urgency.</pre>
+                    </div>
+                    <button onclick="comparePrompts('A-7', 'Write compelling product descriptions that highlight benefits and create urgency.\n\nProduct: Wireless noise-canceling headphones')" class="btn btn-secondary">尝试 Zero-Shot</button>
+                </div>
+
+                <div class="prompt-option">
+                    <h4>Few-Shot 方法</h4>
+                    <div class="code-block">
+                        <pre>Write compelling product descriptions following these examples:
+
+Example 1:
+Product: Smart Watch
+Description: "Don't let another workout go untracked. This smart watch monitors your heart rate, counts your steps, and keeps you motivated with personalized fitness goals. Limited stock - only 50 left!"
+
+Example 2:
+Product: Coffee Maker
+Description: "Wake up to café-quality coffee every morning. This programmable coffee maker brews the perfect cup while you sleep, so you never have to wait for your caffeine fix. Order today and transform your mornings forever!"</pre>
+                    </div>
+                    <button onclick="comparePrompts('B-7', 'Write compelling product descriptions following these examples:\n\nExample 1:\nProduct: Smart Watch\nDescription: \"Don\\'t let another workout go untracked. This smart watch monitors your heart rate, counts your steps, and keeps you motivated with personalized fitness goals. Limited stock - only 50 left!\"\n\nExample 2:\nProduct: Coffee Maker\nDescription: \"Wake up to café-quality coffee every morning. This programmable coffee maker brews the perfect cup while you sleep, so you never have to wait for your caffeine fix. Order today and transform your mornings forever!\"\n\nNow write a description for:\nProduct: Wireless noise-canceling headphones')" class="btn btn-secondary">尝试 Few-Shot</button>
+                </div>
+            </div>
+
+            <div id="comparison-results-7" class="comparison-results"></div>
+        </div>
+
+        <div class="exercise-container">
+            <h2>🎯 练习 7.7：边缘情况处理</h2>
+
+            <p><strong>进阶练习：</strong>创建展示如何处理边缘情况和异常输入的示例。</p>
+
+            <div class="exercise-input">
+                <label for="exercise-7-7">你的边缘情况示例：</label>
+                <textarea id="exercise-7-7" rows="12" placeholder="Show examples handling incomplete, ambiguous, or unusual inputs..."></textarea>
+                <button onclick="runExercise('7-7')" class="btn btn-primary">测试边缘情况</button>
+            </div>
+
+            <div id="result-7-7" class="exercise-result"></div>
+
+            <p><strong>任务：</strong>处理不完整邮件、混合情绪和讽刺的邮件情感分析</p>
+
+            <div class="hint-box">
+                <details>
+                    <summary>💡 边缘情况类型</summary>
+                    <ul>
+                        <li>信息不完整</li>
+                        <li>含义模糊</li>
+                        <li>混合情绪</li>
+                        <li>讽刺或反语</li>
+                        <li>非常短或非常长的输入</li>
+                    </ul>
+                </details>
+            </div>
+        </div>
+
+        <div class="alert alert-success">
+            <p><strong>Few-Shot 提示掌握要点：</strong></p>
+            <ul>
+                <li>示例比冗长的指令更强大</li>
+                <li>2-5个多样化的示例通常能产生最佳结果</li>
+                <li>示例之间格式和风格的一致性至关重要</li>
+                <li>示例中包含边缘情况有助于处理异常输入</li>
+                <li>思维链示例能提高推理质量</li>
+                <li>对于复杂任务，few-shot 远远优于 zero-shot</li>
+            </ul>
+        </div>
+    ` }
 };
 
 export const exerciseHints7 = {
@@ -221,7 +408,7 @@ Extracted Info: {
   "cuisine": "Sushi/Japanese",
   "food_quality": "Great - fresh fish",
   "service": "Friendly staff",
-  "price_range": "$15-20 per roll", 
+  "price_range": "$15-20 per roll",
   "crowd_level": "Busy during lunch",
   "overall_sentiment": "Positive"
 }
@@ -295,14 +482,14 @@ Ticket: "The app keeps crashing when I try to upload photos. I've tried restarti
 Category: Technical Issue
 Priority: High
 
-Example 2:  
+Example 2:
 Ticket: "I was charged twice for my subscription this month. Can you please refund the duplicate charge?"
 Category: Billing Question
 Priority: High
 
 Example 3:
 Ticket: "Would it be possible to add a dark mode feature? It would be much easier on the eyes for night use."
-Category: Feature Request  
+Category: Feature Request
 Priority: Low
 
 Example 4:
@@ -321,7 +508,7 @@ Example 1:
 Email: "Thanks for the 'help'... really appreciate waiting 3 days for a response."
 Analysis: {
   "sentiment": "Negative",
-  "confidence": "High", 
+  "confidence": "High",
   "indicators": "Sarcasm in quotes around 'help', complaint about response time",
   "emotion": "Frustration/Sarcasm"
 }
@@ -347,4 +534,4 @@ Analysis: {
 Now analyze:
 Email: "Well this is just fantastic. Another update that breaks everything. But hey, at least the loading screen looks pretty now."`
     }
-}; 
+};
